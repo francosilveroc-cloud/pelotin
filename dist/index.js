@@ -40,7 +40,6 @@ async function cargarProductos() {
             throw new Error("Error al cargar productos");
         }
         const datos = await respuesta.json();
-        // Convertimos los datos recibidos a sus tipos correctos
         productos = datos.map((prod) => ({
             id: Number(prod.id),
             nombre: String(prod.nombre),

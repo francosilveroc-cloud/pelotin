@@ -65,7 +65,6 @@ async function cargarProductos(): Promise<void> {
 
         const datos = await respuesta.json();
 
-        // Convertimos los datos recibidos a sus tipos correctos
         productos = datos.map((prod: any) => ({
             id: Number(prod.id),
             nombre: String(prod.nombre),
